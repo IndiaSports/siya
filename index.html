@@ -1,13 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title>Cricket Queen Siya — Official Channel</title>
-  <meta name="theme-color" content="#0f172a">
-
-  <!-- Meta Pixel Code -->
-  <script>
+    <!-- Meta Pixel Code -->
+    <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
     n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -16,972 +11,345 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '29926660233620113');
+    fbq('init', '1612583743229002');
     fbq('track', 'PageView');
-  </script>
-  <noscript>
-    <img height="1" width="1" style="display:none"
-      src="https://www.facebook.com/tr?id=29926660233620113&ev=PageView&noscript=1" />
-  </noscript>
-  <!-- End Meta Pixel Code -->
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@700;800;900&display=swap" rel="stylesheet" />
-
-  <style>
-    :root {
-      --black: #000000;
-      --ch-black: #141414;
-      --eer-black: #1b1b1b;
-      --night-rider: #2e2e2e;
-      --white: #ffffff;
-      --af-white: #f3f3f3;
-      --ch-white: #e1e1e1;
-      --pink-accent: #cda8d6;
-      --pink-deep: #750292;
-      --tg-blue: #229ED9;
-    }
-
-    *, *::before, *::after {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: system-ui, -apple-system, 'Inter', sans-serif;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    html, body {
-      background: #f6f8fb;
-      display: flex;
-      justify-content: center;
-      min-height: 100vh;
-      overflow-x: hidden;
-      padding-bottom: 84px;
-    }
-
-    .shell {
-      width: 100%;
-      max-width: 420px;
-      background: #fff;
-      min-height: 100vh;
-      box-shadow: 0 0 30px rgba(0, 0, 0, 0.06);
-    }
-
-    /* Cover & Profile */
-    .cover {
-      height: 180px;
-      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
-      position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-    }
-
-    .cover img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      opacity: 0.28;
-      position: absolute;
-      inset: 0;
-    }
-
-    .cover-text {
-      position: relative;
-      color: #fff;
-      text-align: center;
-      z-index: 1;
-      padding: 0 16px;
-    }
-
-    .cover-text h1 {
-      font-size: 22px;
-      font-weight: 800;
-      letter-spacing: -0.01em;
-    }
-
-    .cover-text p {
-      font-size: 13px;
-      opacity: 0.9;
-      margin-top: 4px;
-    }
-
-    .profile {
-      text-align: center;
-      padding: 0 20px;
-      margin-top: -48px;
-      position: relative;
-      z-index: 2;
-    }
-
-    .queen-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: #750292;
-      color: #fff;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      padding: 4px 11px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-      box-shadow: 0 6px 16px rgba(117, 2, 146, 0.28);
-    }
-
-    .dp-row {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-    }
-
-    .anvil-badge {
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      background: linear-gradient(180deg, #27272a 0%, #09090b 100%);
-      color: #f4f4f5;
-      border: 1px solid #3f3f46;
-      border-top: 3px solid #71717a;
-      border-radius: 6px 6px 10px 10px;
-      padding: 6px 9px;
-      min-width: 58px;
-      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.28);
-      clip-path: polygon(8% 0%, 92% 0%, 100% 34%, 78% 66%, 94% 100%, 6% 100%, 22% 66%, 0% 34%);
-    }
-
-    .anvil-badge strong {
-      font-size: 10px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #f3c6ff;
-    }
-
-    .anvil-badge span {
-      font-size: 9px;
-      color: #d4d4d8;
-      font-weight: 600;
-    }
-
-    .avatar {
-      width: 96px;
-      height: 96px;
-      border-radius: 50%;
-      border: 4px solid #fff;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
-      background: #fff;
-      object-fit: cover;
-    }
-
-    .profile h2 {
-      font-size: 20px;
-      font-weight: 800;
-      margin-top: 10px;
-      color: #0f172a;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .profile .tag {
-      font-size: 13px;
-      color: #64748b;
-      margin-top: 2px;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: #f1f5f9;
-      border: 1px solid #e2e8f0;
-      border-radius: 20px;
-      padding: 6px 12px;
-      font-size: 12px;
-      color: #334155;
-      margin-top: 10px;
-      font-weight: 500;
-    }
-
-    .disclaimer {
-      font-size: 11px;
-      color: #94a3b8;
-      margin-top: 8px;
-    }
-
-    .content {
-      padding: 20px;
-    }
-
-    /* Primary Telegram Button */
-    .join-btn {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      background: var(--tg-blue);
-      color: #fff;
-      border: none;
-      border-radius: 16px;
-      padding: 16px 18px;
-      cursor: pointer;
-      text-decoration: none;
-      transition: transform 0.16s ease, box-shadow 0.16s ease;
-    }
-
-    .join-btn:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 8px 20px rgba(34, 158, 217, 0.3);
-    }
-
-    .join-btn .icon {
-      width: 48px;
-      height: 48px;
-      background: rgba(255, 255, 255, 0.2);
-      border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .join-btn .text {
-      text-align: left;
-    }
-
-    .join-btn .text b {
-      font-size: 16px;
-      display: block;
-    }
-
-    .join-btn .text span {
-      font-size: 12px;
-      opacity: 0.92;
-    }
-
-    .arrow {
-      margin-left: auto;
-      font-size: 22px;
-      opacity: 0.85;
-    }
-
-    /* Circled Banner: Steam Button Animation + Pink Tooltip/Bounce Text */
-    .steam-ticker-wrap {
-      margin-top: 18px;
-      position: relative;
-      z-index: 1;
-    }
-
-    .ticker-steam-btn {
-      --background: var(--pink-deep);
-      width: 100%;
-      min-height: 48px;
-      border-radius: 16px;
-      padding: 12px 16px;
-      border: none;
-      color: var(--pink-accent);
-      position: relative;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      text-decoration: none;
-      font-size: 12.5px;
-      font-weight: 600;
-      background-color: var(--ch-black);
-      transition: transform 0.2s ease, color 0.2s ease;
-      isolation: isolate;
-    }
-
-    .ticker-steam-btn::before,
-    .ticker-steam-btn::after {
-      content: "";
-      position: absolute;
-      left: -1.5px;
-      top: -1.5px;
-      border-radius: 17.5px;
-      background: linear-gradient(
-        45deg,
-        var(--ch-black),
-        var(--eer-black),
-        var(--pink-deep),
-        var(--pink-accent),
-        var(--pink-deep),
-        var(--eer-black),
-        var(--ch-black)
-      );
-      background-size: 400%;
-      width: calc(100% + 3px);
-      height: calc(100% + 3px);
-      z-index: -1;
-      animation: steamFlow 14s linear infinite;
-    }
-
-    .ticker-steam-btn::after {
-      filter: blur(18px);
-      opacity: 0.45;
-    }
-
-    @keyframes steamFlow {
-      0% { background-position: 0 0; }
-      50% { background-position: 400% 0; }
-      100% { background-position: 0 0; }
-    }
-
-    .pink-bounce-text {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      color: #f3c6ff;
-      border-bottom: 2px solid var(--pink-deep);
-      padding-bottom: 1px;
-      background: linear-gradient(
-        110deg,
-        #d896e8 0%,
-        #ffffff 48%,
-        #d896e8 100%
-      );
-      background-size: 220% 100%;
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      animation: pinkShineFixed 2.2s linear infinite;
-    }
-
-    @keyframes pinkShineFixed {
-      0% { background-position: 180% 0; }
-      100% { background-position: -180% 0; }
-    }
-
-    .ticker-steam-btn:hover .pink-bounce-text {
-      animation: none;
-      color: #ffffff;
-    }
-
-    @keyframes pinkBounce {
-      0%, 100% { transform: translateY(0) scale(1); color: #e2b4ed; }
-      50% { transform: translateY(-2px) scale(1.015); color: #ffffff; }
-      75% { transform: rotate(0.6deg) scale(0.99); color: #cda8d6; }
-    }
-
-    .ticker-tooltip {
-      position: absolute;
-      top: -36px;
-      left: 50%;
-      transform: translateX(-50%) translateY(6px);
-      background: var(--pink-deep);
-      color: #fff;
-      font-size: 11px;
-      font-weight: 600;
-      padding: 5px 11px;
-      border-radius: 6px;
-      white-space: nowrap;
-      opacity: 0;
-      pointer-events: none;
-      transition: all 0.25s ease;
-      box-shadow: 0 6px 16px rgba(117, 2, 146, 0.35);
-    }
-
-    .ticker-tooltip::after {
-      content: "";
-      position: absolute;
-      bottom: -4px;
-      left: 50%;
-      transform: translateX(-50%) rotate(45deg);
-      width: 8px;
-      height: 8px;
-      background: var(--pink-deep);
-    }
-
-    .steam-ticker-wrap:hover .ticker-tooltip {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
-
-    /* Content Cards */
-    .teach {
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-radius: 16px;
-      padding: 16px;
-      margin-top: 16px;
-    }
-
-    .teach h3 {
-      font-size: 14px;
-      color: #0f172a;
-      margin-bottom: 8px;
-    }
-
-    .teach ul {
-      font-size: 13px;
-      color: #475569;
-      line-height: 1.75;
-      padding-left: 18px;
-    }
-
-    .footer {
-      text-align: center;
-      padding: 20px;
-      font-size: 11px;
-      color: #94a3b8;
-    }
-
-    .footer a {
-      color: #64748b;
-      text-decoration: none;
-      margin: 0 6px;
-    }
-
-    /* Bottom Floating Action Button */
-    .floating-bar {
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      z-index: 900;
-      display: flex;
-      justify-content: center;
-      padding: 10px 14px 12px;
-      background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(10px);
-      border-top: 1px solid #e2e8f0;
-    }
-
-    .floating-btn {
-      width: 100%;
-      max-width: 392px;
-      height: 46px;
-      border-radius: 22px;
-      border: none;
-      background: var(--ch-black);
-      color: #ffffff;
-      font-size: 14px;
-      font-weight: 700;
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      position: relative;
-      cursor: pointer;
-      isolation: isolate;
-      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.24);
-      transition: transform 0.16s ease;
-    }
-
-    .floating-btn::before,
-    .floating-btn::after {
-      content: "";
-      position: absolute;
-      left: -1.5px;
-      top: -1.5px;
-      width: calc(100% + 3px);
-      height: calc(100% + 3px);
-      border-radius: 23.5px;
-      background: linear-gradient(
-        45deg,
-        var(--ch-black),
-        var(--eer-black),
-        var(--night-rider),
-        var(--ch-white),
-        var(--night-rider),
-        var(--eer-black),
-        var(--ch-black)
-      );
-      background-size: 400%;
-      z-index: -1;
-      animation: steamFlow 18s linear infinite;
-    }
-
-    .floating-btn::after {
-      filter: blur(22px);
-      opacity: 0.45;
-    }
-
-    .floating-btn:active {
-      transform: scale(0.98);
-    }
-
-    /* Fullscreen Black Fade + AURA +9999 Overlay */
-    .aura-overlay {
-      position: fixed;
-      inset: 0;
-      z-index: 9999;
-      background: #050505;
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-      transform: scale(1.04);
-      transition:
-        transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
-        opacity 0.32s ease,
-        visibility 0.32s ease;
-      overflow: hidden;
-      contain: layout style paint;
-      will-change: transform, opacity;
-    }
-
-    .aura-overlay.is-open {
-      opacity: 1;
-      visibility: visible;
-      pointer-events: auto;
-      transform: scale(1);
-    }
-
-    .aura-veil-text {
-      position: absolute;
-      z-index: 1;
-      font-family: 'Outfit', 'Inter', sans-serif;
-      font-weight: 300;
-      font-size: clamp(1.75rem, 11vw, 4.5rem);
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.1);
-      pointer-events: none;
-      user-select: none;
-      transform: translate3d(0, 0, 0) scale(0.75);
-      opacity: 0.12;
-      transition:
-        transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-        opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-      will-change: transform, opacity;
-    }
-
-    .aura-overlay.is-open .aura-veil-text {
-      transform: translate3d(0, 0, 0) scale(1.18);
-      opacity: 0.75;
-    }
-
-    .aura-spotlight { display: none; }
-
-    .aura-grain {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      opacity: 0.035;
-      background-image: radial-gradient(rgba(255, 255, 255, 0.75) 0.6px, transparent 0.6px);
-      background-size: 5px 5px;
-    }
-
-    .aura-stage {
-      position: relative;
-      z-index: 2;
-      width: 100%;
-      padding: 1.25rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      transform: translate3d(0, 0, 0) scale(var(--zoom-scale, 1));
-      transform-origin: center center;
-      will-change: transform;
-    }
-
-    .aura-stage.is-shaking {
-      animation: auraMicroShake 0.18s infinite linear;
-    }
-
-    @keyframes auraMicroShake {
-      0% { transform: translate3d(-1px, -0.6px, 0) scale(var(--zoom-scale, 1)); }
-      25% { transform: translate3d(1px, -0.7px, 0) scale(var(--zoom-scale, 1)); }
-      50% { transform: translate3d(-0.8px, 0.9px, 0) scale(var(--zoom-scale, 1)); }
-      75% { transform: translate3d(0.9px, 0.6px, 0) scale(var(--zoom-scale, 1)); }
-      100% { transform: translate3d(0, 0, 0) scale(var(--zoom-scale, 1)); }
-    }
-
-    .aura-display {
-      --aura-size: clamp(1.55rem, 8.6vw, 3.85rem);
-      display: inline-flex;
-      align-items: baseline;
-      justify-content: center;
-      gap: 0.22em;
-      font-family: 'Outfit', 'Cormorant Garamond', sans-serif;
-      font-size: var(--aura-size);
-      font-weight: 900;
-      line-height: 1;
-      letter-spacing: 0.04em;
-      user-select: none;
-      white-space: nowrap;
-      max-width: 100%;
-    }
-
-    .aura-word, .aura-counter {
-      font-size: var(--aura-size);
-      font-variant-numeric: tabular-nums;
-      display: inline-block;
-      position: relative;
-      transform-origin: center bottom;
-      will-change: transform;
-    }
-
-    .aura-shine {
-      color: rgba(255, 255, 255, 0.95);
-      -webkit-text-stroke: clamp(1.2px, 0.45vw, 2.8px) #ffffff;
-      paint-order: stroke fill;
-      background-image: linear-gradient(
-        112deg,
-        rgba(235, 235, 235, 0.85) 0%,
-        rgba(235, 235, 235, 0.85) 34%,
-        #ffffff 50%,
-        rgba(235, 235, 235, 0.85) 66%,
-        rgba(235, 235, 235, 0.85) 100%
-      );
-      background-size: 260% 100%;
-      -webkit-background-clip: text;
-      background-clip: text;
-      animation: auraShineMove 1.45s linear infinite;
-      text-shadow: 0 4px 14px rgba(0, 0, 0, 0.9);
-    }
-
-    @keyframes auraShineMove {
-      0% { background-position: 140% 0; }
-      100% { background-position: -140% 0; }
-    }
-
-    .aura-counter.is-ticking {
-      animation: auraNumberPulse 0.12s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    @keyframes auraNumberPulse {
-      0% { transform: translate3d(0, 0, 0) scale(0.965); }
-      55% { transform: translate3d(0, 0, 0) scale(1.015); }
-      100% { transform: translate3d(0, 0, 0) scale(1); }
-    }
-
-    .aura-display.is-complete .aura-word,
-    .aura-display.is-complete .aura-counter {
-      animation: auraCompleteFlare 0.72s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-    }
-
-    @keyframes auraCompleteFlare {
-      0% { transform: translate3d(0, 0, 0) scale(0.95); }
-      50% { transform: translate3d(0, 0, 0) scale(1.05); }
-      100% { transform: translate3d(0, 0, 0) scale(1); }
-    }
-
-    .aura-hairline {
-      width: 0;
-      height: 1px;
-      margin: 1.15rem auto 0;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.7), transparent);
-      transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .aura-hairline.is-active {
-      width: min(68vw, 280px);
-    }
-
-    .aura-status {
-      margin-top: 0.85rem;
-      font-size: clamp(0.58rem, 2.2vw, 0.7rem);
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.62);
-    }
-  </style>
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1612583743229002&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Siya Cricket Hub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            width: 100%;
+            overflow-x: hidden;
+            background: linear-gradient(135deg, #FFD6E7, #FF69B4, #C71585);
+            color: #333;
+            min-height: 100vh;
+            background-attachment: fixed;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 20px 0 14px;
+        }
+
+        .profile-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 14px;
+        }
+
+        .profile-image {
+            width: 132px;
+            height: 132px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #fff;
+            margin-bottom: 16px;
+            box-shadow: 0 6px 15px rgba(199, 21, 133, 0.4);
+        }
+
+        .profile-name {
+            font-size: 1.85rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15);
+            color: #fff;
+            line-height: 1.2;
+        }
+
+        .tagline {
+            font-size: 1.08rem;
+            margin-bottom: 18px;
+            color: #FFE4F3;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+
+        .btn {
+            display: block;
+            background: #8A2BE2;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            padding: 15px 18px;
+            margin: 8px 0;
+            text-align: center;
+            width: 100%;
+            border: none;
+            font-size: 1.08rem;
+            box-shadow: 0 4px 10px rgba(138, 43, 226, 0.4);
+            transition: all 0.25s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(138, 43, 226, 0.6);
+            background: #9B30FF;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn:after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: 0.5s;
+        }
+
+        .btn:hover:after {
+            left: 100%;
+        }
+
+        .mobile-header-btn {
+            display: none;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            gap: 8px;
+            margin: 16px 0;
+            padding: 14px 10px;
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .stat-item {
+            flex: 1;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 1.55rem;
+            font-weight: 700;
+            color: #fff;
+            line-height: 1.2;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: #FFE4F3;
+            margin-top: 2px;
+        }
+
+        .features {
+            padding: 20px 16px;
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            margin: 16px 0;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 1.38rem;
+            margin-bottom: 16px;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .feature-list {
+            list-style: none;
+            max-width: 340px;
+            margin: 0 auto;
+        }
+
+        .feature-item {
+            padding: 11px 4px;
+            color: #fff;
+            font-size: 1.02rem;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            display: flex;
+            align-items: center;
+        }
+
+        .feature-item:last-child {
+            border-bottom: none;
+        }
+
+        .feature-item:before {
+            content: "✓";
+            color: #8A2BE2;
+            font-weight: bold;
+            margin-right: 10px;
+            background: #fff;
+            min-width: 20px;
+            height: 20px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            border-radius: 50%;
+        }
+
+        .cta-section {
+            text-align: center;
+            padding: 18px 8px;
+            margin: 14px 0 10px;
+        }
+
+        .cta-title {
+            font-size: 1.45rem;
+            margin-bottom: 8px;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .cta-text {
+            color: #FFE4F3;
+            margin-bottom: 14px;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .advertiser {
+            color: #FFE4F3;
+            font-size: 0.98rem;
+            margin-top: 6px;
+            margin-bottom: 14px;
+            font-weight: 500;
+        }
+
+        .mobile-buttons {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.92);
+            padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+            display: none;
+            z-index: 100;
+            box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.25);
+        }
+
+        .mobile-buttons .btn {
+            margin: 0;
+            padding: 14px 16px;
+            font-size: 1.05rem;
+        }
+
+        @media (max-width: 768px) {
+            .desktop-btn {
+                display: none;
+            }
+
+            .mobile-header-btn {
+                display: block;
+                margin-top: 8px;
+            }
+
+            .mobile-buttons {
+                display: block;
+            }
+
+            .container {
+                padding-bottom: 88px;
+            }
+
+            .profile-image {
+                width: 120px;
+                height: 120px;
+            }
+
+            .profile-name {
+                font-size: 1.65rem;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .mobile-buttons {
+                display: none;
+            }
+
+            .desktop-btn {
+                display: block;
+            }
+        }
+    </style>
 </head>
 <body>
-  <div class="shell">
-    <div class="cover">
-      <img src="https://i.pinimg.com/1200x/14/98/f2/1498f2aabcc74c30ddc379483ea82420.jpg"
-           onerror="this.src='https://d1yei2z3i6k35z.cloudfront.net/13184094/69d7dc041cc236.91777255_photo_2026-03-25_21-03-07.jpg'"
-           alt="Cricket Queen Siya Cover">
+    <div class="container">
+        <header class="header">
+            <div class="profile-container">
+                <img src="https://d1yei2z3i6k35z.cloudfront.net/13184094/695b9500347d9_unnamed7.jpg" alt="Siya Profile" class="profile-image" style="width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #fff;">
+                <h1 class="profile-name" style="color:#fff;">Siya Cricket Hub</h1>
+                <div class="tagline" style="color:#FFE4F3;">Daily Cricket Info &amp; Score Coverage</div>
+                <a href="https://t.me/+9tDi13vDgXU5ZTll" class="btn desktop-btn" style="background:#8A2BE2;color:#fff;">Join Free Telegram</a>
+                <a href="https://t.me/+9tDi13vDgXU5ZTll" class="btn mobile-header-btn" style="background:#8A2BE2;color:#fff;">Join Free Telegram</a>
+            </div>
+        </header>
+
+        <div class="stats" style="background:rgba(255,255,255,0.2);">
+            <div class="stat-item">
+                <div class="stat-number" style="color:#fff;">95%</div>
+                <div class="stat-label" style="color:#FFE4F3;">Coverage</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" style="color:#fff;">50K+</div>
+                <div class="stat-label" style="color:#FFE4F3;">Members</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" style="color:#fff;">24/7</div>
+                <div class="stat-label" style="color:#FFE4F3;">Updates</div>
+            </div>
+        </div>
+
+        <section class="features" style="background:rgba(255,255,255,0.2);">
+            <h2 class="section-title" style="color:#fff;">What You Get</h2>
+            <ul class="feature-list">
+                <li class="feature-item" style="color:#fff;">Pitch &amp; Weather Notes</li>
+                <li class="feature-item" style="color:#fff;">Squad &amp; Lineup News</li>
+                <li class="feature-item" style="color:#fff;">Daily Cricket Notes</li>
+                <li class="feature-item" style="color:#fff;">Live Score Alerts</li>
+                <li class="feature-item" style="color:#fff;">Match Summaries</li>
+            </ul>
+        </section>
+
+        <section class="cta-section">
+            <h2 class="cta-title" style="color:#fff;">Join the Telegram Channel</h2>
+            <p class="cta-text" style="color:#FFE4F3;">Join kar lo bichari bahut sad hai. isko leads chaiye yarrrr 😭🥀  </p>
+            <div class="advertiser" style="color:#FFE4F3;">
+                Tap below to open Telegram
+            </div>
+            <a href="https://t.me/+9tDi13vDgXU5ZTll" class="btn desktop-btn" style="background:#8A2BE2;color:#fff;">Open Telegram Channel</a>
+        </section>
     </div>
 
-    <div class="profile">
-      <div class="dp-row">
-        <img class="avatar"
-             src="https://d1yei2z3i6k35z.cloudfront.net/13184094/69d7dc041cc236.91777255_photo_2026-03-25_21-03-07.jpg"
-             onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200'"
-             alt="Cricket Queen Siya">
-      </div>
-      <h2>
-        Cricket Queen Siya
-        <svg style="width:18px;height:18px;fill:#0088cc;" viewBox="0 0 24 24">
-          <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-1.9 14.7L6 12.6l1.5-1.5 2.6 2.6 6.4-6.4 1.5 1.5-7.9 7.9z"/>
-        </svg>
-      </h2>
-      <p class="tag">Cricket Match Analysis &amp; Pitch Reports</p>
-      <div class="badge">🏆 248K+ Community • 98% Accuracy</div>
-      <p class="disclaimer">For informational &amp; educational purposes only</p>
+    <div class="mobile-buttons" style="background:rgba(0,0,0,0.92);">
+        <a href="https://t.me/+9tDi13vDgXU5ZTll" class="btn" style="background:#8A2BE2;color:#fff;">Join Free Telegram</a>
     </div>
-
-    <div class="content">
-      <a href="https://t.me/+v-P6GJ9kSd8xMDQ1" target="_blank" rel="noopener noreferrer" class="join-btn" data-aura-action="telegram">
-        <span class="icon">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="white">
-            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
-          </svg>
-        </span>
-        <span class="text">
-          <b>JOIN TELEGRAM NOW</b>
-          <span>Daily Match Analysis • Free</span>
-        </span>
-        <span class="arrow">›</span>
-      </a>
-
-      <!-- Circled Live Banner: Steam Button + Fixed-Position Pink Shine Text -->
-      <div class="steam-ticker-wrap">
-        <a href="https://t.me/+v-P6GJ9kSd8xMDQ1" target="_blank" rel="noopener noreferrer" class="ticker-steam-btn" data-aura-action="live-ticker">
-          <span class="pink-bounce-text">🔥 LIVE: Next Match Preview Ready • Join Now for Instant Alerts!</span>
-        </a>
-      </div>
-
-      <div class="teach">
-        <h3>What You Will Learn</h3>
-        <ul>
-          <li>How to Read Pitch Report &amp; Dew Impact</li>
-          <li>Pre-Match Analysis 3 Hours Prior</li>
-          <li>Proper Loss-Cut &amp; Bookset Guidance</li>
-        </ul>
-      </div>
-
-      <div class="footer">
-        <a href="#privacy" data-aura-action="privacy">Privacy Policy</a> |
-        <a href="https://t.me/+v-P6GJ9kSd8xMDQ1" target="_blank" rel="noopener noreferrer" data-aura-action="advertiser">Channel</a>
-        <p style="margin-top:8px">© 2026 Cricket Queen Siya</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- Floating Bottom Join Button -->
-  <div class="floating-bar">
-    <a href="https://t.me/+v-P6GJ9kSd8xMDQ1" target="_blank" rel="noopener noreferrer" class="floating-btn" data-aura-action="floating-telegram">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
-      </svg>
-      <span>Join Siya on Telegram</span>
-    </a>
-  </div>
-
-  <!-- Black Fade + AURA +9999 Gate Overlay -->
-  <div id="auraOverlay" class="aura-overlay" aria-hidden="true">
-    <div id="auraVeilText" class="aura-veil-text" aria-hidden="true">AURA</div>
-    <div class="aura-spotlight"></div>
-    <div class="aura-grain"></div>
-    <div id="auraStage" class="aura-stage">
-      <div id="auraDisplay" class="aura-display">
-        <span class="aura-word aura-shine">AURA</span>
-        <span id="auraCounter" class="aura-counter aura-shine">+1</span>
-      </div>
-      <div id="auraHairline" class="aura-hairline"></div>
-      <div id="auraStatus" class="aura-status">Unlocking...</div>
-    </div>
-  </div>
-
-  <script>
-    (function() {
-      'use strict';
-
-      const DURATION_MS = 4000;
-      const START_VALUE = 1;
-      const END_VALUE = 9999;
-
-      const overlay = document.getElementById('auraOverlay');
-      const stage = document.getElementById('auraStage');
-      const display = document.getElementById('auraDisplay');
-      const counter = document.getElementById('auraCounter');
-      const hairline = document.getElementById('auraHairline');
-      const statusEl = document.getElementById('auraStatus');
-
-      let isPlaying = false;
-      let rafId = null;
-      let fadeTimer = null;
-      let navTimer = null;
-      let pulseTimer = null;
-      let lastVal = START_VALUE;
-      let lastSoundTime = 0;
-      let lastZoomBucket = -1;
-
-      let audioCtx = null;
-      let masterGain = null;
-
-      function trackSubscribeEvent(actionName) {
-        try {
-          if (typeof window.fbq === 'function') {
-            window.fbq('track', 'Subscribe', {
-              content_name: actionName || 'telegram_join',
-              status: 'completed'
-            });
-          }
-        } catch (err) {}
-      }
-
-      function initAudio() {
-        try {
-          const Ctx = window.AudioContext || window.webkitAudioContext;
-          if (!Ctx) return;
-          if (!audioCtx) {
-            audioCtx = new Ctx();
-            masterGain = audioCtx.createGain();
-            masterGain.gain.value = 0.75;
-            masterGain.connect(audioCtx.destination);
-          }
-          if (audioCtx.state === 'suspended') {
-            audioCtx.resume();
-          }
-        } catch (err) {}
-      }
-
-      function playBellOrHit(progress, isFinal) {
-        if (!audioCtx || audioCtx.state !== 'running' || !masterGain) return;
-        const now = audioCtx.currentTime;
-        if (!isFinal && now - lastSoundTime < 0.068) return;
-        lastSoundTime = now;
-
-        try {
-          if (isFinal) {
-            const osc = audioCtx.createOscillator();
-            const gain = audioCtx.createGain();
-            osc.type = 'sine';
-            osc.frequency.setValueAtTime(1980, now);
-            osc.frequency.exponentialRampToValueAtTime(1986, now + 0.25);
-            gain.gain.setValueAtTime(0.0008, now);
-            gain.gain.exponentialRampToValueAtTime(0.045, now + 0.004);
-            gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.28);
-            osc.connect(gain);
-            gain.connect(masterGain);
-            osc.start(now);
-            osc.stop(now + 0.3);
-          } else {
-            const baseFreq = 1680 + progress * 500;
-            const osc = audioCtx.createOscillator();
-            const gain = audioCtx.createGain();
-            osc.type = 'sine';
-            osc.frequency.setValueAtTime(baseFreq, now);
-            osc.frequency.exponentialRampToValueAtTime(baseFreq * 1.004, now + 0.11);
-            gain.gain.setValueAtTime(0.0008, now);
-            gain.gain.exponentialRampToValueAtTime(0.05, now + 0.003);
-            gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.12);
-            osc.connect(gain);
-            gain.connect(masterGain);
-            osc.start(now);
-            osc.stop(now + 0.13);
-          }
-        } catch (err) {}
-      }
-
-      function triggerPulse() {
-        clearTimeout(pulseTimer);
-        counter.classList.remove('is-ticking');
-        requestAnimationFrame(() => {
-          counter.classList.add('is-ticking');
-          pulseTimer = setTimeout(() => counter.classList.remove('is-ticking'), 120);
-        });
-      }
-
-      function executeAction(href, target) {
-        if (!href || href === '#privacy') return;
-        if (target === '_blank') {
-          const opened = window.open(href, '_blank', 'noopener,noreferrer');
-          if (!opened) {
-            window.location.href = href;
-          }
-        } else {
-          window.location.href = href;
-        }
-      }
-
-      function runAuraGate(href, target, actionName) {
-        if (isPlaying) return;
-        isPlaying = true;
-        clearTimeout(fadeTimer);
-        clearTimeout(navTimer);
-        clearTimeout(pulseTimer);
-        if (rafId) cancelAnimationFrame(rafId);
-
-        lastVal = START_VALUE;
-        lastSoundTime = 0;
-        lastZoomBucket = -1;
-
-        counter.textContent = '+' + START_VALUE;
-        display.classList.remove('is-complete');
-        hairline.classList.add('is-active');
-        statusEl.textContent = 'AURA RISING...';
-        stage.style.setProperty('--zoom-scale', '1');
-        stage.classList.add('is-shaking');
-
-        initAudio();
-
-        overlay.classList.add('is-open');
-        overlay.setAttribute('aria-hidden', 'false');
-
-        fadeTimer = setTimeout(() => {
-          triggerPulse();
-          playBellOrHit(0, false);
-
-          const startTime = performance.now();
-
-          function tick(now) {
-            const elapsed = now - startTime;
-            const p = Math.min(Math.max(elapsed / DURATION_MS, 0), 1);
-            const eased = 1 - Math.pow(1 - p, 1.35);
-            const val = Math.min(END_VALUE, Math.max(START_VALUE, Math.round(START_VALUE + (END_VALUE - START_VALUE) * eased)));
-
-            const zoomBucket = Math.floor(eased * 140);
-            if (zoomBucket !== lastZoomBucket) {
-              lastZoomBucket = zoomBucket;
-              stage.style.setProperty('--zoom-scale', (1 + (zoomBucket / 140) * 0.14).toFixed(3));
-            }
-
-            if (val !== lastVal) {
-              lastVal = val;
-              counter.textContent = '+' + val;
-              triggerPulse();
-              playBellOrHit(p, false);
-            }
-
-            if (p < 1) {
-              rafId = requestAnimationFrame(tick);
-            } else {
-              counter.textContent = '+' + END_VALUE;
-              stage.style.setProperty('--zoom-scale', '1.14');
-              stage.classList.remove('is-shaking');
-              display.classList.add('is-complete');
-              statusEl.textContent = 'AURA +9999';
-              playBellOrHit(1, true);
-
-              // Fire Subscribe only after the full AURA +9999 animation finishes
-              if (href && href !== '#privacy') {
-                trackSubscribeEvent(actionName);
-              }
-
-              navTimer = setTimeout(() => {
-                executeAction(href, target);
-                overlay.classList.remove('is-open');
-                overlay.setAttribute('aria-hidden', 'true');
-                hairline.classList.remove('is-active');
-                isPlaying = false;
-              }, 680);
-            }
-          }
-
-          rafId = requestAnimationFrame(tick);
-        }, 340);
-      }
-
-      document.addEventListener('click', function(e) {
-        const anchor = e.target.closest('a[href], button[data-href]');
-        if (!anchor) return;
-        const href = anchor.getAttribute('href') || anchor.getAttribute('data-href');
-        if (!href || href.startsWith('javascript:')) return;
-
-        e.preventDefault();
-        const target = anchor.getAttribute('target') || '_self';
-        const actionName = anchor.getAttribute('data-aura-action') || 'telegram_join';
-        runAuraGate(href, target, actionName);
-      }, true);
-    })();
-  </script>
 </body>
 </html>
